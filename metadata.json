@@ -1,0 +1,6 @@
+{
+  "name": "FlameStreak",
+  "description": "Gamified dark-mode consecutive task tracker with evolving fire tiers, competitive ranks, procedural audio, and streak reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
